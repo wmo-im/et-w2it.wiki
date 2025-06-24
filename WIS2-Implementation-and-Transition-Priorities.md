@@ -1,0 +1,6 @@
+A/ Global Cache data volume
+[Jeremy] Data volume growth in the (UK/USA) Global Cache. The Tech Regs suggest 100 GB volume. But as of May-2025, we're on > 500 GB.
+Here are some statistics for how much data is coming from each WIS2 Node ...
+Here are some statistics for how much data is coming from each WIS2 Node ...
+
+
