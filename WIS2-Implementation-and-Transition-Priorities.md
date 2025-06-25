@@ -53,3 +53,17 @@ Possibly draft a cookbook section on WIS2 Node backup
 ## E/ Clear Guidance needed on whether data should be marked as Core or Recommended
 
 [Jeremy] Core vs Recommended decision shouldn’t be conflated with the open licensing
+
+| | License Type |  |  |
+| :--------------- |:---------------:| :-----:| :-----:|
+| Data Policy |     |  Open |Restricted |
+| Aligné à gauche  | Core|   Yes | No|
+| Aligné à gauche  | Recommended          |   Yes |Yes |
+
+
+
+
+
+
+
+
