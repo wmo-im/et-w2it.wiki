@@ -1,3 +1,4 @@
 -  [Home](https://github.com/wmo-im/et-w2it/wiki)
 - [Terms of Reference](https://github.com/wmo-im/et-w2it/wiki/Terms-of-Reference)
 -  [Meetings](https://github.com/wmo-im/et-w2it/wiki/Meetings)
+- [Meeting 12 05 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9012%E2%80%9005%E2%80%902025)
