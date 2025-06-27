@@ -1,2 +1,3 @@
 -  [Home](https://github.com/wmo-im/et-w2it/wiki)
+- [Terms of Reference](https://github.com/wmo-im/et-w2it/wiki/Terms-of-Reference)
 -  [Meetings](https://github.com/wmo-im/et-w2it/wiki/Meetings)
