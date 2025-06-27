@@ -1,1 +1,1 @@
--[Meeting 23 06 23](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9023%E2%80%9006%E2%80%902025)
+- [Meeting 23 06 23](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9023%E2%80%9006%E2%80%902025)
