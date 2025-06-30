@@ -87,10 +87,10 @@ o	Send WCMP2 delete notification?
 •	Best practices and potential impact on subscribers (update the cookbook?)
 ## J/ Fixed IP address for Global Services ${\color{red}{(relevant\ to \ ET-WISOP)}}$
 
-•	Some GS are using multiple IP addresses (e.g, JMA is using 6 IP addresses) 
+•	Some GS are using multiple IP addresses (e.g, JMA is using 6 IP addresses)  
 •	Is there a recommendation or best practice for Global Services to use a single fixed IP address or a narrow range of known IPs?  
 •	Agreement on a recommendation or guideline for IP management by Global Services.  
-•	Possibly draft a cookbook section or implementation note on IP address practices and expectations for both publishers and consumers.  
+•	Possibly draft a cookbook section or implementation note on IP address practices and expectations for both publishers and consumers.   
 
 ## K/ Sensor centres.
 
