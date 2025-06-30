@@ -1,4 +1,4 @@
 -  [Home](https://github.com/wmo-im/et-w2it/wiki)
-- https://github.com/wmo-im/et-w2it/wiki/W2IT-Priorities
+- [ET-W2IT Priorities (June 2025)](https://github.com/wmo-im/et-w2it/wiki/W2IT-Priorities)
 - [Terms of Reference](https://github.com/wmo-im/et-w2it/wiki/Terms-of-Reference)
 -  [Meetings](https://github.com/wmo-im/et-w2it/wiki/Meetings)
