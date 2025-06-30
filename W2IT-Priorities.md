@@ -88,15 +88,15 @@ o	Send WCMP2 delete notification?
 ## J/ Fixed IP address for Global Services ${\color{red}{(relevant\ to \ ET-WISOP)}}$
 
 •	Some GS are using multiple IP addresses (e.g, JMA is using 6 IP addresses) 
-•	Is there a recommendation or best practice for Global Services to use a single fixed IP address or a narrow range of known IPs?
-•	Agreement on a recommendation or guideline for IP management by Global Services.
-•	Possibly draft a cookbook section or implementation note on IP address practices and expectations for both publishers and consumers.
+•	Is there a recommendation or best practice for Global Services to use a single fixed IP address or a narrow range of known IPs?  
+•	Agreement on a recommendation or guideline for IP management by Global Services.  
+•	Possibly draft a cookbook section or implementation note on IP address practices and expectations for both publishers and consumers.  
 
 ## K/ Sensor centres.
 
 •	Identify a list of candidate sensor centres 
-•	Identify responsible parties and milestones.
-See also: https://github.com/wmo-im/wis2-sensor-global-cache 
+•	Identify responsible parties and milestones.  
+See also: https://github.com/wmo-im/wis2-sensor-global-cache   
 
 ## L/ WIS2 Node operations and deployment.
 
@@ -107,21 +107,21 @@ See also: https://github.com/wmo-im/wis2-sensor-global-cache
 2/ Designation and assignment of Centre IDs.
 •	Review of GitHub Issue #3 [Approach for the designation/assignment of centre-ids to WIS Centres · Issue #3 · wmo-im/wis2-implementation-transition](https://github.com/wmo-im/wis2-implementation-transition/issues/3)
 
-## M/ WIS2 monitoring and incident management
+## M/ WIS2 monitoring and incident management  
 
-•	Monitoring enhancements
-o	Automated ticket creation
-o	Monitoring notification process (criteria TBD)
-o	Metrics tracking and analysis
-•	Gateways: metrics and monitoring dashboards 
+•	Monitoring enhancements  
+o	Automated ticket creation  
+o	Monitoring notification process (criteria TBD)  
+o	Metrics tracking and analysis  
+•	Gateways: metrics and monitoring dashboards   
 
 ## N/ Security and governance.
 
-•	Absence of defined timeliness requirements for WIS2 Nodes and Global Services in the Technical Regulations
-o	Should this be addressed in future updates?
-•	Cybersecurity concerns:
-o	Lack of guidance on handling denial-of-service (DoS) attacks
-o	Lack of guidance on cybersecurity
+•	Absence of defined timeliness requirements for WIS2 Nodes and Global Services in the Technical Regulations  
+o	Should this be addressed in future updates?  
+•	Cybersecurity concerns:  
+o	Lack of guidance on handling denial-of-service (DoS) attacks  
+o	Lack of guidance on cybersecurity  
 
 ## P/ Migration where on RTH is generating bulletins for multiple centres.
 
