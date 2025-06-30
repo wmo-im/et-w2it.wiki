@@ -46,7 +46,7 @@ Global Brokers would have to ensure that only one of the two is effectively "act
 GitHub Issue #2 [Add backup option for WIS2 Node · Issue #2 · wmo-im/wis2-implementation-transition](https://github.com/wmo-im/wis2-implementation-transition/issues/2) 
 Possibly draft a cookbook section on WIS2 Node backup
 
-## D/ Change management for Global Services
+## D/ Change management for Global Services ${\color{red}{(relevant\ to \ ET-WISOP)}}$
 
 [Jeremy] Notifying stakeholders of changes etc. For example, GDC OGC-API Records end-points from Canada and Germany functionality has been unstable over the last month (as tested by EUMETNET RODEO/MeteoGate).
 
@@ -85,7 +85,7 @@ Should historical data, such as climate and hydrology time series, be published 
 o	Update WCMP2 notification with an end-date?
 o	Send WCMP2 delete notification?
 •	Best practices and potential impact on subscribers (update the cookbook?)
-## J/ Fixed IP address for Global Services.
+## J/ Fixed IP address for Global Services ${\color{red}{(relevant\ to \ ET-WISOP)}}$
 
 •	Some GS are using multiple IP addresses (e.g, JMA is using 6 IP addresses) 
 •	Is there a recommendation or best practice for Global Services to use a single fixed IP address or a narrow range of known IPs?
