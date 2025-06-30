@@ -17,7 +17,7 @@ Thinking out loud on metrics, it would be useful to generate another metric for 
 A GC should capture metrics about messages/topic/centre-id, to be able to sort descending, to trigger communication to a WIS2 Node (monitor/a/wis2/...).  This metric can then be used by a GC to determine whether or not to discard voluminous data that is not properties.cache=false bound (and emit a message via monitor/a/wis2/...).
 Values could be reported back to WIS2 Nodes via monitor/a/wis2/$GLOBAL_CACHE/$WIS2NODE
 
-## B/ Implementation of Global Replay service(s).
+## ${\color{green}{B/ \ Implementation \ of \ Global \ Replay \ service(s)}}$
 
 [Remy]approve the specification Who to implement?
 Step1: endorse the spec (PR:htps://github
@@ -26,7 +26,7 @@ Step3: Canada and South Korea offer to run
 Step 4: encourage Members to use the G replay Service- particularly ECMWF and other NWP centres
 Canada can do this with an official request from SG? Remy, normally the request comes from Members
 See also: https://github.com/wmo-im/wis2-grep 
-## C/ WIS2 Node backup possibility.
+## ${\color{orange}C/ WIS2 \ Node \ backup \ possibility}$
 
 [Remy] Add backup option for WIS2 Node: 
 
@@ -63,7 +63,7 @@ Possibly draft a cookbook section on WIS2 Node backup
 … And Core data needs to follow the approved WMO data formats (i.e., BUFR4); Recommended data can provide alternative encodings.
 … And we don’t want to overwhelm data consumers with more data than they’re expecting (especially for those data consumers that are migrating from GTS) – e.g., high-frequency observations, high-resolution.
 
-## F/ Metadata management and catalogue synchronization.
+## ${\color{green} F/ Metadata \ management \ and \ catalogue \ synchronization}$
 
 •	Different contents in GDCs: https://jira.wmo.int/browse/WI-55 
 •	Persistent presence of outdated topics in catalogues
@@ -79,7 +79,7 @@ Also see https://github.com/wmo-im/wis2-implementation-transition/issues/4
 
 Should historical data, such as climate and hydrology time series, be published through WIS2, and if so, how can this be done effectively?
 
-## I/ Handling of discontinued data.
+## ${\color{orrange}I/ Handling \ of \ discontinued \ data}$
 
 •	Procedures for retiring datasets:
 o	Update WCMP2 notification with an end-date?
@@ -127,7 +127,7 @@ o	Lack of guidance on cybersecurity
 
 [Kai] How do we do the transition if in the GTS era one RTH is generating the bulletins for two centers, whereas in WIS2, both centers will operate their own WIS2 Node. The question being how to ensure that no stations are lost, when the two centers do not migrate to WIS2 at the same time. Do we have both Gateways active in that case?
 
-## Q/ Readiness for metadata validation (effective 1-Sep-2025) date to be changed 
+## ${\color{green}Q/ Readiness \ for \ metadata \ validation }$ (effective 1-Sep-2025  date to be changed) 
 
 [Kai?] The other issue would be we still have several centers that provide data without metadata. And we discussed the issues with the GDC. What steps do we need to take to ensure everything works fine when the metadata check is enabled on September 1st? Here I would find it helpful if the monitor messages also contained the checks that failed (i.e. Missing Metadata ID or topic not matching or no metadata available at all).
 
