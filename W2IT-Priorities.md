@@ -100,12 +100,12 @@ See also: https://github.com/wmo-im/wis2-sensor-global-cache
 
 ## L/ WIS2 Node operations and deployment.
 
-1/ EUMETSAT DCP integration.
-•	Implications if EUMETSAT sets up a WIS2 Node for Data Collection Platform (DCP)
-•	Responsibilities of countries: duplicating datasets vs. distributed data access?
-•	Subscription strategies for end-users (e.g., Congo data from national node and EUMETSAT-DCP)
-2/ Designation and assignment of Centre IDs.
-•	Review of GitHub Issue #3 [Approach for the designation/assignment of centre-ids to WIS Centres · Issue #3 · wmo-im/wis2-implementation-transition](https://github.com/wmo-im/wis2-implementation-transition/issues/3)
+1/ EUMETSAT DCP integration.  
+•	Implications if EUMETSAT sets up a WIS2 Node for Data Collection Platform (DCP)    
+•	Responsibilities of countries: duplicating datasets vs. distributed data access?  
+•	Subscription strategies for end-users (e.g., Congo data from national node and EUMETSAT-DCP)  
+2/ Designation and assignment of Centre IDs.  
+•	Review of GitHub Issue #3 [Approach for the designation/assignment of centre-ids to WIS Centres · Issue #3 · wmo-im/wis2-implementation-transition](https://github.com/wmo-im/wis2-implementation-transition/issues/3)  
 
 ## M/ WIS2 monitoring and incident management  
 
@@ -133,33 +133,33 @@ o	Lack of guidance on cybersecurity
 
 ## R/ Proposed topics and updates for the WIS2 Cookbook.
 
-1/ Subscribing to Dataset Metadata Notifications
+1/ Subscribing to Dataset Metadata Notifications  
 
 
 •	Topic: How consumers can subscribe to notifications about new or updated datasets via metadata notifications (WCMP2 records).
 
-•	Update Needed: Provide clear examples using MQTT and/or API queries to subscribe to metadata channels (e.g. metadata/#), including filtering by data_status, center_id, or observedProperty.
+•	Update Needed: Provide clear examples using MQTT and/or API queries to subscribe to metadata channels (e.g. metadata/#), including filtering by data_status, center_id, or observedProperty.  
 
-2/ Understanding Dataset Status (Operational vs Experimental)
+2/ Understanding Dataset Status (Operational vs Experimental)  
 
-•	Topic: How consumers can determine if data is classified as operational, pre-operational, or experimental.
+•	Topic: How consumers can determine if data is classified as operational, pre-operational, or experimental.  
 
-•	Update Needed: Clarify the use of data_status in WCMP2 metadata and how consumers can interpret this field 
-for decision-making. Include examples.
+•	Update Needed: Clarify the use of data_status in WCMP2 metadata and how consumers can interpret this field
+for decision-making. Include examples.  
 
-3/ Monitoring Data Availability and Issues via Dashboards
+3/ Monitoring Data Availability and Issues via Dashboards  
 
-•	Topic: How consumers and data publishers can use existing dashboards to identify issues with data provision.
-•	Update Needed: Document dashboard features and how users can interpret metrics, alerts, and status pages. Consider including guidance on interpreting automated tickets or alerts.
+•	Topic: How consumers and data publishers can use existing dashboards to identify issues with data provision.  
+•	Update Needed: Document dashboard features and how users can interpret metrics, alerts, and status pages. Consider including guidance on interpreting automated tickets or alerts.  
 
-4/ Handling Multi-Source or Duplicated Datasets from Regional/Global Centres
+4/ Handling Multi-Source or Duplicated Datasets from Regional/Global Centres  
 
-•	Topic: Regional or global centers (e.g. IFREMER, future METEOALARM) may act as data integrators, aggregating, quality-controlling, or transforming data from multiple upstream sources.
+•	Topic: Regional or global centers (e.g. IFREMER, future METEOALARM) may act as data integrators, aggregating, quality-controlling, or transforming data from multiple upstream sources.  
 
-•	Challenge: This can lead to multiple entries of similar datasets, which may confuse users.
-•	Update Needed:
+•	Challenge: This can lead to multiple entries of similar datasets, which may confuse users.  
+•	Update Needed:  
 
-o	Add guidance or best practices for avoiding ambiguity
+o	Add guidance or best practices for avoiding ambiguity  
 
 o	Would providing clear, well-structured metadata that explains the differences between datasets be considered 
 sufficient? 
