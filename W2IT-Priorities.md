@@ -232,34 +232,33 @@ For all metrics relating to retrieval of data (see list) the following labels sh
 3.	source … the location where the data is retrieved from: if extracted from the WNM this shall be “wnm” (to be confirmed by @Tom Kralidis), if the WNM includes properties.cache-id use that value, else use the centre-id where the data originated
 This change affects: Global Caches, Gateways and maybe Global Monitor dashboards / Sensor Centres.
 The following metrics relate to data “retrieval” - either in-line from the message or download from a URL
-For Global Cache:
-•	wmo_wis2_gc_downloaded_total
-•	wmo_wis2_gc_downloaded_errors_total
-•	wmo_wis2_gc_dataserver_status_flag
-•	wmo_wis2_gc_dataserver_last_download_timestamp_seconds << the last time an attempt was made, successful or not
-•	wmo_wis2_gc_integrity_failed_total
-For WIS2-to-GTS gateway: 
-•	wmo_wis2_wg_downloaded_total
-•	wmo_wis2_wg_downloaded_errors_total
-•	wmo_wis2_wg_dataserver_status_flag
-•	wmo_wis2_wg_dataserver_last_download_timestamp_seconds
-•	wmo_wis2_wg_integrity_failed_total
+For Global Cache:  
+•	wmo_wis2_gc_downloaded_total  
+•	wmo_wis2_gc_downloaded_errors_total  
+•	wmo_wis2_gc_dataserver_status_flag  
+•	wmo_wis2_gc_dataserver_last_download_timestamp_seconds << the last time an attempt was made, successful or not  
+•	wmo_wis2_gc_integrity_failed_total  
+For WIS2-to-GTS gateway:   
+•	wmo_wis2_wg_downloaded_total  
+•	wmo_wis2_wg_downloaded_errors_total  
+•	wmo_wis2_wg_dataserver_status_flag  
+•	wmo_wis2_wg_dataserver_last_download_timestamp_seconds  
+•	wmo_wis2_wg_integrity_failed_total  
 
 10/ Set retention period for Global Monitors to be a minimum of 50GB to allow for gathering of performance statistics for KPIs.
 
 11/ Implement “blacklisting” of TTAAii CCCC headers in the GTS-to-WIS2 Gateways.
 
-Whitelists for WIS2-to-GTS gateway and blacklists for GTS-to-WIS2 gateway
+Whitelists for WIS2-to-GTS gateway and blacklists for GTS-to-WIS2 gateway  
 In the current situation, when a WIS-to-GTS gateway publishes data onto the GTS, these bulletins will be republished back into WIS2 (albeit in the gts-centric topics used by the two _gts-to-wis2 gateways). 
 We want to avoid this duplication, thereby encouraging (requiring!) data consumers to access data natively published into WIS2 using the “proper” topic hierarchies.
 Consequently, we agree that the GTS-to-WIS2 gateways should implement a “blacklist” that directly corresponds to the “whitelist” of TTAAii CCCC used by the WIS2-to-GTS gateways. The blacklist would be used to filter out and discard bulletins that appear on the list.
-Secretariat to update their “MSS decommissioning” procedures to include sending the list of TTAAii CCCC headers to the GTS-to-WIS2 gateways operators (DWD, JMA).
+Secretariat to update their “MSS decommissioning” procedures to include sending the list of TTAAii CCCC headers to the GTS-to-WIS2 gateways operators (DWD, JMA).  
 
 12/ Update WIS2 Cookbook (or Guide?) to make it clear to data publishers that properties.gts should only be used in WIS2 Notification Messages that relate to data that may be shared on the GTS with a TTAAii CCCC header. 
-Reiterate that the intention of the properties.gts is to enable the WIS2-to-GTS gateway to map the data it receives into a GTS bulletin for distribution. Inclusion of data in a GTS bulletin from “extra” stations will be problematic.
+Reiterate that the intention of the properties.gts is to enable the WIS2-to-GTS gateway to map the data it receives into a GTS bulletin for distribution. Inclusion of data in a GTS bulletin from “extra” stations will be problematic.  
 
-13/ Amend WIS2 documentation to indicated that, in addition to providing TTAAii CCCC, Members wanting to decommission their MSS also indicate which observation stations are associated with each bulletin header (where that's appropriate).
-Because that will make it easier to determine what data is being shared prior to their MSS being decommissioned.
+13/ Amend WIS2 documentation to indicated that, in addition to providing TTAAii CCCC, Members wanting to decommission their MSS also indicate which observation stations are associated with each bulletin header (where that's appropriate).Because that will make it easier to determine what data is being shared prior to their MSS being decommissioned.
 
 
 
