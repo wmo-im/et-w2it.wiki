@@ -213,25 +213,25 @@ Note: a Global Cache cannot pre-determine a mapping between the dataserver URL (
 8/ Require that Global Caches include properties.cache-id to identify where data is hosted by a Global Cache.
 The problem with using “dataserver” as a metric label
 
-•	A WIS2 Node might use several dataservers (e.g., ca-eccc-msc) which adds complexity to the metrics.
-•	We’re not really interested in differentiating between a WIS2 Node’s dataservers - only the behaviour of the WIS2 Node as a whole.
-•	Furthermore, if a WIS2 Node changes its dataserver(s), previous metrics referencing a retired dataserver will remain forever (or until reset).
-•	For the _dataserver_status_flag metric, this means that it will always look like the server is connected (or always failed) because the metrics are only changed when an attempt to use that dataserver was made.
-So - instead of using the host-name as the “dataserver”, we propose to use the centre-id for where the data is hosted - either a WIS2 Node or a Global Cache.
-Where the data is hosted by the origin WIS2 Node it is simple to use the centre-id provided in the notification message.
-However, Global Caches don’t currently identify themselves - except through the download URL.
+•	A WIS2 Node might use several dataservers (e.g., ca-eccc-msc) which adds complexity to the metrics.  
+•	We’re not really interested in differentiating between a WIS2 Node’s dataservers - only the behaviour of the WIS2 Node as a whole.  
+•	Furthermore, if a WIS2 Node changes its dataserver(s), previous metrics referencing a retired dataserver will remain forever (or until reset).  
+•	For the _dataserver_status_flag metric, this means that it will always look like the server is connected (or always failed) because the metrics are only changed when an attempt to use that dataserver was made.  
+So - instead of using the host-name as the “dataserver”, we propose to use the centre-id for where the data is hosted - either a WIS2 Node or a Global Cache.  
+Where the data is hosted by the origin WIS2 Node it is simple to use the centre-id provided in the notification message.  
+However, Global Caches don’t currently identify themselves - except through the download URL.  
 Consequently, to help identify when data is hosted in a Global Cache, a Global Cache should add 
-properties.cache-id = « centre-id »
-… to every notification message they publish - effectively “signing” the message.
+properties.cache-id = « centre-id »  
+… to every notification message they publish - effectively “signing” the message.  
 
 9/ Update labels used for Global Services metrics.
 
-For all metrics relating to retrieval of data (see list) the following labels shall be used:
-1.	centre-id … the “centre-id” of the origin WIS2 Node where the data was first published
-2.	report-by … the “centre-id” of the Global Service reporting the metric
-3.	source … the location where the data is retrieved from: if extracted from the WNM this shall be “wnm” (to be confirmed by @Tom Kralidis), if the WNM includes properties.cache-id use that value, else use the centre-id where the data originated
-This change affects: Global Caches, Gateways and maybe Global Monitor dashboards / Sensor Centres.
-The following metrics relate to data “retrieval” - either in-line from the message or download from a URL
+For all metrics relating to retrieval of data (see list) the following labels shall be used:  
+1.	centre-id … the “centre-id” of the origin WIS2 Node where the data was first published  
+2.	report-by … the “centre-id” of the Global Service reporting the metric  
+3.	source … the location where the data is retrieved from: if extracted from the WNM this shall be “wnm” (to be confirmed by @Tom Kralidis), if the WNM includes properties.cache-id use that value, else use the centre-id where the data originated  
+This change affects: Global Caches, Gateways and maybe Global Monitor dashboards / Sensor Centres.  
+The following metrics relate to data “retrieval” - either in-line from the message or download from a URL  
 For Global Cache:  
 •	wmo_wis2_gc_downloaded_total  
 •	wmo_wis2_gc_downloaded_errors_total  
@@ -245,20 +245,20 @@ For WIS2-to-GTS gateway:
 •	wmo_wis2_wg_dataserver_last_download_timestamp_seconds  
 •	wmo_wis2_wg_integrity_failed_total  
 
-10/ Set retention period for Global Monitors to be a minimum of 50GB to allow for gathering of performance statistics for KPIs.
+10/ Set retention period for Global Monitors to be a minimum of 50GB to allow for gathering of performance statistics for KPIs.  
 
-11/ Implement “blacklisting” of TTAAii CCCC headers in the GTS-to-WIS2 Gateways.
+11/ Implement “blacklisting” of TTAAii CCCC headers in the GTS-to-WIS2 Gateways.  
 
-Whitelists for WIS2-to-GTS gateway and blacklists for GTS-to-WIS2 gateway  
+Whitelists for WIS2-to-GTS gateway and blacklists for GTS-to-WIS2 gateway.  
 In the current situation, when a WIS-to-GTS gateway publishes data onto the GTS, these bulletins will be republished back into WIS2 (albeit in the gts-centric topics used by the two _gts-to-wis2 gateways). 
-We want to avoid this duplication, thereby encouraging (requiring!) data consumers to access data natively published into WIS2 using the “proper” topic hierarchies.
-Consequently, we agree that the GTS-to-WIS2 gateways should implement a “blacklist” that directly corresponds to the “whitelist” of TTAAii CCCC used by the WIS2-to-GTS gateways. The blacklist would be used to filter out and discard bulletins that appear on the list.
-Secretariat to update their “MSS decommissioning” procedures to include sending the list of TTAAii CCCC headers to the GTS-to-WIS2 gateways operators (DWD, JMA).  
+We want to avoid this duplication, thereby encouraging (requiring!) data consumers to access data natively published into WIS2 using the “proper” topic hierarchies.  
+Consequently, we agree that the GTS-to-WIS2 gateways should implement a “blacklist” that directly corresponds to the “whitelist” of TTAAii CCCC used by the WIS2-to-GTS gateways. The blacklist would be used to filter out and discard bulletins that appear on the list.  
+Secretariat to update their “MSS decommissioning” procedures to include sending the list of TTAAii CCCC headers to the GTS-to-WIS2 gateways operators (DWD, JMA).   
 
 12/ Update WIS2 Cookbook (or Guide?) to make it clear to data publishers that properties.gts should only be used in WIS2 Notification Messages that relate to data that may be shared on the GTS with a TTAAii CCCC header. 
 Reiterate that the intention of the properties.gts is to enable the WIS2-to-GTS gateway to map the data it receives into a GTS bulletin for distribution. Inclusion of data in a GTS bulletin from “extra” stations will be problematic.  
 
-13/ Amend WIS2 documentation to indicated that, in addition to providing TTAAii CCCC, Members wanting to decommission their MSS also indicate which observation stations are associated with each bulletin header (where that's appropriate).Because that will make it easier to determine what data is being shared prior to their MSS being decommissioned.
+13/ Amend WIS2 documentation to indicated that, in addition to providing TTAAii CCCC, Members wanting to decommission their MSS also indicate which observation stations are associated with each bulletin header (where that's appropriate).Because that will make it easier to determine what data is being shared prior to their MSS being decommissioned.  
 
 
 
