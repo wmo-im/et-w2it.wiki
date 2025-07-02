@@ -101,27 +101,27 @@ See also: https://github.com/wmo-im/wis2-sensor-global-cache
 ## L/ WIS2 Node operations and deployment.
 
 1/ EUMETSAT DCP integration.  
-•	Implications if EUMETSAT sets up a WIS2 Node for Data Collection Platform (DCP)    
-•	Responsibilities of countries: duplicating datasets vs. distributed data access?  
-•	Subscription strategies for end-users (e.g., Congo data from national node and EUMETSAT-DCP)  
+ - Implications if EUMETSAT sets up a WIS2 Node for Data Collection Platform (DCP)    
+ - Responsibilities of countries: duplicating datasets vs. distributed data access?  
+ - Subscription strategies for end-users (e.g., Congo data from national node and EUMETSAT-DCP)
 2/ Designation and assignment of Centre IDs.  
-•	Review of GitHub Issue #3 [Approach for the designation/assignment of centre-ids to WIS Centres · Issue #3 · wmo-im/wis2-implementation-transition](https://github.com/wmo-im/wis2-implementation-transition/issues/3)  
+ - Review of GitHub Issue #3 [Approach for the designation/assignment of centre-ids to WIS Centres · Issue #3 · wmo-im/wis2-implementation-transition](https://github.com/wmo-im/wis2-implementation-transition/issues/3)  
 
 ## M/ WIS2 monitoring and incident management  
 
-•	Monitoring enhancements  
-o	Automated ticket creation  
-o	Monitoring notification process (criteria TBD)  
-o	Metrics tracking and analysis  
-•	Gateways: metrics and monitoring dashboards   
+- Monitoring enhancements  
+  - Automated ticket creation
+  - Monitoring notification process (criteria TBD)
+  - Metrics tracking and analysis 
+- Gateways: metrics and monitoring dashboards   
 
 ## N/ Security and governance.
 
-•	Absence of defined timeliness requirements for WIS2 Nodes and Global Services in the Technical Regulations  
-o	Should this be addressed in future updates?  
-•	Cybersecurity concerns:  
-o	Lack of guidance on handling denial-of-service (DoS) attacks  
-o	Lack of guidance on cybersecurity  
+- Absence of defined timeliness requirements for WIS2 Nodes and Global Services in the Technical Regulations  
+ -Should this be addressed in future updates?  
+ -Cybersecurity concerns:  
+ -Lack of guidance on handling denial-of-service (DoS) attacks  
+ -Lack of guidance on cybersecurity  
 
 ## P/ Migration where on RTH is generating bulletins for multiple centres.
 
@@ -134,37 +134,30 @@ o	Lack of guidance on cybersecurity
 ## R/ Proposed topics and updates for the WIS2 Cookbook.
 
 1/ Subscribing to Dataset Metadata Notifications  
-
-
-•	Topic: How consumers can subscribe to notifications about new or updated datasets via metadata notifications (WCMP2 records).
-
-•	Update Needed: Provide clear examples using MQTT and/or API queries to subscribe to metadata channels (e.g. metadata/#), including filtering by data_status, center_id, or observedProperty.  
+  - Topic: How consumers can subscribe to notifications about new or updated datasets via metadata notifications (WCMP2 records).
+  - Update Needed: Provide clear examples using MQTT and/or API queries to subscribe to metadata channels (e.g. metadata/#), including filtering by data_status, center_id, or observedProperty.  
 
 2/ Understanding Dataset Status (Operational vs Experimental)  
 
-•	Topic: How consumers can determine if data is classified as operational, pre-operational, or experimental.  
-
-•	Update Needed: Clarify the use of data_status in WCMP2 metadata and how consumers can interpret this field
+   - Topic: How consumers can determine if data is classified as operational, pre-operational, or experimental.  
+   - Update Needed: Clarify the use of data_status in WCMP2 metadata and how consumers can interpret this field
 for decision-making. Include examples.  
 
 3/ Monitoring Data Availability and Issues via Dashboards  
 
-•	Topic: How consumers and data publishers can use existing dashboards to identify issues with data provision.  
-•	Update Needed: Document dashboard features and how users can interpret metrics, alerts, and status pages. Consider including guidance on interpreting automated tickets or alerts.  
+  - Topic: How consumers and data publishers can use existing dashboards to identify issues with data provision.  
+  - Update Needed: Document dashboard features and how users can interpret metrics, alerts, and status pages. Consider including guidance on interpreting automated tickets or alerts.  
 
 4/ Handling Multi-Source or Duplicated Datasets from Regional/Global Centres  
 
-•	Topic: Regional or global centers (e.g. IFREMER, future METEOALARM) may act as data integrators, aggregating, quality-controlling, or transforming data from multiple upstream sources.  
+  - Topic: Regional or global centers (e.g. IFREMER, future METEOALARM) may act as data integrators, aggregating, quality-controlling, or transforming data from multiple upstream sources.  
 
-•	Challenge: This can lead to multiple entries of similar datasets, which may confuse users.  
-•	Update Needed:  
-
-o	Add guidance or best practices for avoiding ambiguity  
-
-o	Would providing clear, well-structured metadata that explains the differences between datasets be considered 
+  - Challenge: This can lead to multiple entries of similar datasets, which may confuse users.  
+  - Update Needed:  
+    - Add guidance or best practices for avoiding ambiguity
+    - Would providing clear, well-structured metadata that explains the differences between datasets be considered 
 sufficient? 
-
-o	Or should there be a coordination mechanism or guidance to avoid duplication and ensure clarity for end users?
+    - Or should there be a coordination mechanism or guidance to avoid duplication and ensure clarity for end users?
 
 ## S/ Issues & Recommendations identified at the Preparation meeting for WIS2-to-GTS Gateway Test (Feb-2025)
 
@@ -198,7 +191,7 @@ Global Cache behaviour (at least for de-dwd-global-cache) is:
 
 5.	If download successful, validate file integrity (properties.integrity). Else report error [end] 
 
-6.	If validation successful, proceed to cache the data [end]. Else, report error [end]
+6.	If validation successful, proceed to cache the data [end]. Else, report error [end]  
 
 7/ Update the metrics definitions to clarify the different meaning of how centre-id is used as a label.
 
