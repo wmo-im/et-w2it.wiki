@@ -79,7 +79,7 @@ Also see https://github.com/wmo-im/wis2-implementation-transition/issues/4
 
 Should historical data, such as climate and hydrology time series, be published through WIS2, and if so, how can this be done effectively?
 
-## ${\color{orrange}I/ Handling \ of \ discontinued \ data}$
+## ${\color{orange}I/ Handling \ of \ discontinued \ data}$
 
 •	Procedures for retiring datasets:
 o	Update WCMP2 notification with an end-date?
