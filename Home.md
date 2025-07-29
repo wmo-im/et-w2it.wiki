@@ -11,7 +11,6 @@ David Podeur | France | david.podeur@meteo.fr
 TSUBOI Kentaro | Japan | k-tsuboi@met.kishou.go.jp
 Steve OLSON | USA | steve.r.olson@noaa.gov
 Kai Thorsten Wirt | Germany | kai-thorsten.wirt@dwd.de
-Pavel Tsukanov | Russia | p.tsukanov@avia.mecom.ru
 Weiqing Qu | Australia | weiqing.qu@bom.gov.au
 Angelica Guterres | USA | angelica.gutierrez@noaa.gov
 Jan OSUSKY | HMEI | jan.osusky@iblsoft.com
