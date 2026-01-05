@@ -1,6 +1,6 @@
 - [Meeting 05 01 2026](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9005%E2%80%9001%E2%80%902026)
 - [Meeting 08 12 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9008%E2%80%9012%E2%80%902025)
-- [Meeting 24 11 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9024%E2%80%9011%E2%80%90202)
+- [Meeting 24 11 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9024%E2%80%9011%E2%80%902025)
 - [Meeting 10 11 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9010%E2%80%9011%E2%80%902025)
 - [Meeting 29 09 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9029%E2%80%9009%E2%80%902025)
 - [Meeting 15 09 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9015%E2%80%9009%E2%80%902025)
