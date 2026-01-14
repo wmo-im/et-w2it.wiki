@@ -19,7 +19,8 @@ DRAFT
 - release/publish web versions after WMO approval in May/June 2026
 
 ## Fast-track 2025-2 approval procedure 
-- **final draft** available for comment by NFPs on WIS until 23 January 2026
+- **final draft** 
+- available for comment by NFPs on WIS until 23 January 2026
 - see GitHub issue on [FT2025-2 proposal](https://github.com/wmo-im/tt-wismd/issues/4)
 - includes amendments to WNM, WTH, WCMP2 and WIS2 Guide
 - release/publish web versions after WMO approval January/February 2026
