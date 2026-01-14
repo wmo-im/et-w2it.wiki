@@ -5,7 +5,8 @@ DRAFT
 - January/February 2027
 
 ## INFCOM-4 and EC/Cg sessions
-- **in development** - see [INFCOM-4 project board](https://github.com/orgs/wmo-im/projects/34/views/7) for list of amendments
+- **in development** 
+- see [INFCOM-4 project board](https://github.com/orgs/wmo-im/projects/34/views/7) for list of amendments
 - finalize amendments by beginning of summer
 - Secretariat produce INFCOM docs as needed and send to publication department 
 - Approval by INFCOM-4 session November 2026 and by subsequently EC/Cg (if needed) 
