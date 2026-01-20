@@ -2,7 +2,7 @@
 
 DRAFT 
 
-## Publish new PDF editions of WIS2 Manual and WIS2 Guide
+## Publish new PDF editions of WIS2 Manual, Guide and Transition guidance
 - request LSP to republish with all amendments from 2024 - 2026
 - January/February 2027
 
