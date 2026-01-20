@@ -1,4 +1,5 @@
 -  [Home](https://github.com/wmo-im/et-w2it/wiki)
 - [ET-W2IT Priorities (June 2025)](https://github.com/wmo-im/et-w2it/wiki/W2IT-Priorities-(23-June-2025))
 - [Terms of Reference](https://github.com/wmo-im/et-w2it/wiki/Terms-of-Reference)
--  [Meetings](https://github.com/wmo-im/et-w2it/wiki/Meetings)
+- [Meetings](https://github.com/wmo-im/et-w2it/wiki/Meetings)
+- [WIS2 Publication Timelines](https://github.com/wmo-im/et-w2it/wiki/WIS2PublicationTimelines)
