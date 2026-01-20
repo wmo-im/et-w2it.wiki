@@ -14,6 +14,9 @@ DRAFT
 - Approval by INFCOM-4 session November 2026 and by subsequently EC/Cg (if needed) 
 - release/publish web versions after WMO approval December 2026/January 2027
 
+## WIS2 Cookbook
+ - release/publish new web version April/May 2026
+
 ## Fast-track 2026-1 approval procedure
 - **in development**
 - see [FT2026-1 project board](https://github.com/orgs/wmo-im/projects/34/views/8) for list of amendments
