@@ -18,3 +18,4 @@
 - [Meeting 07 07 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9007%E2%80%9007%E2%80%902025)
 - [Meeting 23 06 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9023%E2%80%9006%E2%80%902025)
 - [Meeting 12 05 2025](https://github.com/wmo-im/et-w2it/wiki/Meeting%E2%80%9012%E2%80%9005%E2%80%902025)
+- [Meeting 8-10 06 2026, Brasilia](https://github.com/wmo-im/et-w2it/blob/main/et-w2it-8to10JUN2026-brasilia-minutes.md)
